@@ -2,6 +2,6 @@ eval_id,learner_id,expected_first_training,expected_path_duration_hours,expected
 EVAL-R1,LRN-001,TR-002,72-72,CERT-003,"DE path: advanced SQL + Spark + Airflow. Python level confirmed by test",ok
 EVAL-R2,LRN-005,TR-003,48-48,CERT-002,"Python and statistics confirmed by test: ML, then feature engineering",ok
 EVAL-R3,LRN-003,TR-019,72-72,CERT-004,"Docker and CI/CD missing: DevOps basics, then MLOps. Docker level to confirm by test before TR-005 and before TR-006",needs_review
-EVAL-R4,LRN-007,TR-010,56-88,CERT-005,"ML Engineer to LLM: LLM basics then LLMOps",ok
+EVAL-R4,LRN-007,TR-010,56-56,CERT-005,"ML Engineer to LLM: LLM basics then LLMOps",ok
 EVAL-R5,LRN-004,TR-005 or TR-001,56-80,CERT-004,"DevOps to MLOps: Docker confirmed, Python not tested. TR-005 only if intermediate Python is confirmed, otherwise TR-001 first and a test before TR-005",needs_review
 EVAL-R6,LRN-012,TR-019,48-48,CERT-004,"MLflow covered by TR-005. CI/CD basics missing. Docker tested below the level required by TR-006: new test needed before TR-006",needs_review

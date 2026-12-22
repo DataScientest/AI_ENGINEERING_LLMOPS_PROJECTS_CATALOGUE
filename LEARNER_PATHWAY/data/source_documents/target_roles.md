@@ -96,7 +96,7 @@ Builds and maintains data pipelines. Manages data storage, processing and qualit
 | Advanced SQL and Optimization | 16h | SQL basics |
 | Data Engineering with Apache Spark | 40h | Python, SQL |
 | Airflow and Orchestration | 16h | Python |
-| DevOps Fundamentals for Data | 16h | Git, Docker |
+| DevOps Fundamentals for Data | 16h | None |
 
 ---
 
@@ -123,7 +123,7 @@ Deploys and maintains ML models in production. Manages the lifecycle, monitoring
 
 | Training | Duration | Prerequisites |
 |----------|----------|---------------|
-| DevOps Fundamentals for Data | 16h | Git, Docker |
+| DevOps Fundamentals for Data | 16h | None |
 | MLOps Fundamentals | 24h | Docker, Python |
 | Advanced MLOps — Production | 32h | MLOps Fundamentals |
 

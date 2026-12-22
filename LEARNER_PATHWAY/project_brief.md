@@ -34,7 +34,7 @@ A skill listed in a learner's profile is a claim, not a proof. Two sources can c
 - **A technical test** (`skill_test_results.csv`): below 50 is `beginner`, 50 to 79 is `intermediate`, 80 to 100 is `advanced`.
 - **A passed training**: `assessments.csv` shows whether the learner passed, and `training_outcomes.csv` gives the level reached. The score applies to the whole training, not to each skill.
 
-If both exist for the same skill, use the higher level. A higher level also meets a lower requirement. `prerequisites.csv` gives the level needed to start a training. `certifications.csv` lists the skills to cover without a level: any confirmed level counts.
+If both exist for the same skill, use the higher level. A higher level also meets a lower requirement, and a confirmed `sql_advanced` also covers `sql_basics`. `completed_trainings` in a profile shows that a training was followed; only a pass in `assessments.csv` confirms its level. `prerequisites.csv` gives the level needed to start a training. `certifications.csv` lists the skills to cover without a level: any confirmed level counts. Its `recommended_trainings` are listed in learning order; skip those the learner does not need.
 
 Not every learner has been tested on every skill, and some required levels can only be confirmed by a test. A missing result means that the level is unknown, not that the learner lacks the skill. In the evaluation set, `expected_status` is `ok` when every mandatory prerequisite is confirmed or gained earlier in the pathway. It is `needs_review` when the advisor must first obtain a confirmation.
 
