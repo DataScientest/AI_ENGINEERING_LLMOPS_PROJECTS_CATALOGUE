@@ -18,4 +18,5 @@ TR-012,sql_advanced,intermediate,true,"Understand Spark optimizations"
 TR-015,ml_concepts,beginner,true,
 TR-016,python_basics,intermediate,true,
 TR-018,python_basics,intermediate,true,"DAGs in Python"
-TR-020,architecture_data,intermediate,true,"Strict prerequisite — capstone course"
+TR-020,sql_advanced,intermediate,true,"Capstone course: TR-002 or equivalent"
+TR-020,aws_core,intermediate,true,"Capstone course: TR-007 or equivalent"
