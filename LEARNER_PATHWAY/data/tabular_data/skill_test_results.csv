@@ -1,0 +1,15 @@
+test_id,learner_id,skill,score,level,test_date
+TST-001,LRN-001,python_basics,68,intermediate,2024-03-04
+TST-002,LRN-001,sql_basics,57,intermediate,2024-03-04
+TST-003,LRN-003,python_basics,74,intermediate,2024-03-05
+TST-004,LRN-004,docker,86,advanced,2024-03-05
+TST-005,LRN-005,python_basics,58,intermediate,2024-03-06
+TST-006,LRN-005,statistics_basics,44,beginner,2024-03-06
+TST-007,LRN-007,python_basics,84,advanced,2024-03-07
+TST-008,LRN-007,docker,61,intermediate,2024-03-07
+TST-009,LRN-009,python_basics,47,beginner,2024-03-08
+TST-010,LRN-012,docker,64,intermediate,2024-03-11
+TST-011,LRN-015,python_basics,88,advanced,2024-03-12
+TST-012,LRN-015,docker,49,beginner,2024-03-12
+TST-013,LRN-019,python_basics,79,intermediate,2024-03-13
+TST-014,LRN-020,python_basics,80,advanced,2024-03-13

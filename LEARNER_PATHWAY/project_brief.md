@@ -21,9 +21,22 @@ The following datasets are provided. They are working sources; which ones you se
 - `data/tabular_data/learners.csv`: learner profiles, goals and availability.
 - `data/tabular_data/assessments.csv`: results of past assessments.
 - `data/tabular_data/training_catalog.csv`: catalog of trainings and their characteristics.
+- `data/tabular_data/training_outcomes.csv`: level reached in each skill after passing a training.
 - `data/tabular_data/prerequisites.csv`: prerequisites between trainings or skills.
+- `data/tabular_data/skill_test_results.csv`: results of technical tests, one score per learner and skill (synthetic data).
 - `data/tabular_data/certifications.csv`: information about certifications.
 - `data/evaluation_sets/eval_recommendations.csv`: reference cases to build and run your evaluation.
+
+### How to read skill levels
+
+A skill listed in a learner's profile is a claim, not a proof. Two sources can confirm a level:
+
+- **A technical test** (`skill_test_results.csv`): below 50 is `beginner`, 50 to 79 is `intermediate`, 80 to 100 is `advanced`.
+- **A passed training**: `assessments.csv` shows whether the learner passed, and `training_outcomes.csv` gives the level reached. The score applies to the whole training, not to each skill.
+
+If both exist for the same skill, use the higher level. A higher level also meets a lower requirement. `prerequisites.csv` gives the level needed to start a training. `certifications.csv` lists the skills to cover without a level: any confirmed level counts.
+
+Not every learner has been tested on every skill, and some required levels can only be confirmed by a test. A missing result means that the level is unknown, not that the learner lacks the skill. In the evaluation set, `expected_status` is `ok` when every mandatory prerequisite is confirmed or gained earlier in the pathway. It is `needs_review` when the advisor must first obtain a confirmation.
 
 ## Real-world constraints
 
