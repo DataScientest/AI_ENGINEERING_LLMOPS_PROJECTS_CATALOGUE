@@ -21,9 +21,22 @@ Les jeux suivants sont fournis. Ils représentent des sources de travail ; leur 
 - `donnees/donnees_tabulaire/learners.csv` : profils d'apprenants, objectifs et disponibilités.
 - `donnees/donnees_tabulaire/assessments.csv` : résultats d'évaluations passées.
 - `donnees/donnees_tabulaire/training_catalog.csv` : catalogue de formations et leurs caractéristiques.
+- `donnees/donnees_tabulaire/training_outcomes.csv` : niveau atteint dans chaque compétence après la réussite d'une formation.
 - `donnees/donnees_tabulaire/prerequisites.csv` : prérequis entre formations ou compétences.
+- `donnees/donnees_tabulaire/skill_test_results.csv` : résultats de tests techniques, une note par apprenant et par compétence (données synthétiques).
 - `donnees/donnees_tabulaire/certifications.csv` : informations sur les certifications.
 - `donnees/jeux_evaluation/eval_recommendations.csv` : cas de référence pour construire et exécuter votre évaluation.
+
+### Comment lire les niveaux de compétence
+
+Une compétence indiquée dans le profil d'un apprenant est une déclaration, pas une preuve. Deux sources peuvent confirmer un niveau :
+
+- **Un test technique** (`skill_test_results.csv`) : moins de 50 correspond à `beginner`, de 50 à 79 à `intermediate`, de 80 à 100 à `advanced`.
+- **Une formation réussie** : `assessments.csv` indique si l'apprenant a réussi, et `training_outcomes.csv` donne le niveau atteint. La note porte sur la formation entière, pas sur chaque compétence.
+
+Si les deux existent pour une même compétence, retenez le niveau le plus élevé. Un niveau supérieur répond aussi à une exigence inférieure, et `sql_advanced` confirmé couvre aussi `sql_basics`. `completed_trainings` dans un profil indique qu'une formation a été suivie ; seule une réussite dans `assessments.csv` confirme son niveau. `prerequisites.csv` donne le niveau nécessaire pour commencer une formation. `certifications.csv` liste les compétences à couvrir sans préciser de niveau : tout niveau confirmé compte. Ses `recommended_trainings` sont données dans l'ordre d'apprentissage ; ignorez celles dont l'apprenant n'a pas besoin.
+
+Tous les apprenants n'ont pas été testés sur toutes les compétences, et certains niveaux exigés ne peuvent être confirmés que par un test. Un résultat absent signifie que le niveau est inconnu, pas que l'apprenant n'a pas la compétence. Dans le jeu d'évaluation, `expected_status` vaut `ok` quand chaque prérequis obligatoire est confirmé ou acquis plus tôt dans le parcours. Il vaut `needs_review` quand le conseiller doit d'abord obtenir une confirmation.
 
 ## Contraintes réelles
 
