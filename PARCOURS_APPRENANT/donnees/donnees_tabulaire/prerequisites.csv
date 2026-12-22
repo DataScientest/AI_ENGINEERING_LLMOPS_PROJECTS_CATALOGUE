@@ -18,4 +18,5 @@ TR-012,sql_advanced,intermediate,true,"Comprendre les optimisations Spark"
 TR-015,ml_concepts,beginner,true,
 TR-016,python_basics,intermediate,true,
 TR-018,python_basics,intermediate,true,"DAGs en Python"
-TR-020,architecture_data,intermediate,true,"Prérequis strict — cours intégrateur"
+TR-020,sql_advanced,intermediate,true,"Cours intégrateur : TR-002 ou équivalent"
+TR-020,aws_core,intermediate,true,"Cours intégrateur : TR-007 ou équivalent"
